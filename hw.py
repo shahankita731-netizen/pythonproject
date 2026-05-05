@@ -182,7 +182,7 @@ elif 15 <= temp <= 30:
 elif temp < 15:
     print('It\'s cold, wear warm clothes!')
    
-   
+
  #16
 menu = input('Enter menu item (Pizza, Burger, Pasta): ')
  
@@ -233,4 +233,6 @@ elif month in [9, 10, 11]:
     print('Autumn')
 else:
     print('Invalid month')
+    
  
+ #
